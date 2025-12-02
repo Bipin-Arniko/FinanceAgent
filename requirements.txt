@@ -1,0 +1,15 @@
+yfinance
+duckduckgo-search
+# pin a commonly used release? Uncomment and set a version if necessary
+# duckduckgo-search==2.7.0
+xgboost
+scikit-learn
+pandas
+numpy
+shap
+uvicorn
+fastapi
+python-dotenv
+transformers
+torch
+requests
